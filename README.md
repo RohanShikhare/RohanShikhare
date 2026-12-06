@@ -138,21 +138,6 @@ Freelance frontend contribution: reusable **React components and 5–6 pages** w
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=RohanShikhare&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=06b6d4&icon_color=06b6d4&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RohanShikhare&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=06b6d4&langs_count=6" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=RohanShikhare&theme=tokyonight&hide_border=true&background=0f172a&ring=06b6d4&fire=06b6d4&currStreakLabel=06b6d4" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RohanShikhare&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=06b6d4&line=06b6d4&point=ffffff" alt="Contribution graph" width="100%" />
-
-</div>
-
----
-
 ## 🎯 Current Focus
 
 - 🧠 Data Structures & Algorithms
